@@ -21,7 +21,7 @@ const Footer = () => (
       <span style={{ color: '#4ade80' }}>Tailwind CSS</span>
       <br />
       <span style={{ opacity: 0.5 }}>
-        SpeedPaint AI — No server needed. 100% runs in your browser.
+        Speed Painter — No server needed. 100% runs in your browser.
       </span>
     </p>
   </footer>

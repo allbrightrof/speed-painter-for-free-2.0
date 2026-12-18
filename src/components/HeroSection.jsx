@@ -37,7 +37,7 @@ const HeroSection = () => {
             style={{ background: '#a78bfa' }}
           />
         </span>
-        AI-Powered · Canvas Animation
+        Canvas Animation
       </div>
 
       {/* ── Main Heading ── */}
@@ -51,7 +51,7 @@ const HeroSection = () => {
           marginBottom: '1rem',
         }}
       >
-        SpeedPaint<span style={{ color: '#38bdf8' }}>AI</span>
+        Speed <span style={{ color: '#38bdf8' }}>Painter</span>
       </h1>
 
       {/* ── Subheading ── */}
